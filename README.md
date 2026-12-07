@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/parvvsood/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/parvvsood/LeetCode-Questions/tree/master/0049-group-anagrams) |
+| [0091-decode-ways](https://github.com/parvvsood/LeetCode-Questions/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/parvvsood/LeetCode-Questions/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/parvvsood/LeetCode-Questions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/parvvsood/LeetCode-Questions/tree/master/0227-basic-calculator-ii) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/parvvsood/LeetCode-Questions/tree/master/0022-generate-parentheses) |
+| [0091-decode-ways](https://github.com/parvvsood/LeetCode-Questions/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/parvvsood/LeetCode-Questions/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/parvvsood/LeetCode-Questions/tree/master/0509-fibonacci-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/parvvsood/LeetCode-Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
